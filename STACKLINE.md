@@ -5,8 +5,8 @@ Independent Stackline maintenance of `tslib@2.9.1`. Original authors, licenses, 
 ## Install and migrate
 
 ```sh
-npm install @stackline/tslib@1.1.0
-npm install tslib@npm:@stackline/tslib@1.1.0
+npm install @stackline/tslib@1.1.1
+npm install tslib@npm:@stackline/tslib@1.1.1
 ```
 
 The second form retains the historical dependency key and imports. The release version is independent from the upstream API version. Embedded upstream version strings stay unchanged unless a documented source rebuild requires otherwise.

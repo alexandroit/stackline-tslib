@@ -10,9 +10,17 @@
 
 **[Documentation](https://alexandro.net/docs/vanilla/tslib/)** | **[npm](https://www.npmjs.com/package/@stackline/tslib)** | **[Issues](https://github.com/alexandroit/stackline-tslib/issues)** | **[Repository](https://github.com/alexandroit/stackline-tslib)**
 
-**Current package version:** `1.1.0`
+**Current package version:** `1.1.1`
 
 ---
+
+## What's new in 1.1.1
+
+Security maintenance release. The published runtime code and public API are unchanged.
+
+- Development and build dependencies moved to fixed releases: `terser` 5.51.4 (CVE-2026-140012), `vite` 8.4.4 (CVE-2026-140097).
+- CI and release builds run on the Node.js 24.24.0 security release (Node.js 22 and 26 lanes moved to 22.24.0 and 26.15.1 where tested).
+- `npm audit` of the development install reports 0 vulnerabilities (previously 2).
 
 ## Why this package?
 
@@ -22,7 +30,7 @@
 
 | Item | Value |
 | :--- | :--- |
-| Package | `@stackline/tslib@1.1.0` |
+| Package | `@stackline/tslib@1.1.1` |
 | API target | `tslib@2.9.1` |
 | Supported Node.js | `See supported framework requirements` |
 | License | `0BSD` |
